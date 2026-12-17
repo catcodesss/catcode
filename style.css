@@ -54,15 +54,6 @@
   border-radius: 6px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-}
-
 html {
   scroll-behavior: smooth;
 }
@@ -385,7 +376,6 @@ h3 {
   padding-block: 112px 96px;
   overflow: hidden;
   background:
-    linear-gradient(90deg, rgba(253, 248, 243, 0.94) 0%, rgba(253, 248, 243, 0.80) 42%, rgba(253, 248, 243, 0.10) 100%),
     url('IMAGENES/FONDO.png') no-repeat center center / cover,
     var(--cream);
 }
@@ -1157,12 +1147,6 @@ h3 {
 
   .section { padding-block: 64px; }
   .hero { padding-block: 56px 48px; }
-  .hero {
-    background:
-      linear-gradient(180deg, rgba(253, 248, 243, 0.93) 0%, rgba(253, 248, 243, 0.82) 100%),
-      url('IMAGENES/FONDO.png') no-repeat center center / cover,
-      var(--cream);
-  }
 
   .nav {
     position: fixed;
